@@ -3,11 +3,11 @@ module github.com/mirastacklabs-ai/kerneltuner
 go 1.27
 
 require (
-	github.com/coreos/go-systemd/v22 v22.7.0
-	github.com/expr-lang/expr v1.17.8
+	github.com/coreos/go-systemd/v22 v22.8.0
+	github.com/expr-lang/expr v1.18.1
 	github.com/safchain/ethtool v0.7.0
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
